@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"/>
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Heatmap</title>
+</head>
+
+<body>
+    <div class="banner">
+        <img src="https://danielandbaker.co.uk/wp-content/uploads/2019/06/Commercial-Property-Law.jpg"
+             alt="Banner image">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Basic Map</a>
+        <a href="choropleth.html">Choropleth Map</a>
+        <a href="heatmap.html" class="active">Heatmap</a>
+    </nav>
+
+    <div class="title">
+        <h1>Heatmap</h1>
+    </div>
+
+    <button onclick="defaultMapSettings()">Default view</button>
+
+    <div class="container">
+        <div id="map" style="height: 700px;"></div>
+    </div>
+
+    <footer class="page-footer">
+        <p><strong>About this map:</strong> This heatmap visualizes where cell towers are most concentrated in Tartu. Warmer (brighter) areas indicate higher density, while cooler areas indicate fewer towers.</p>
+        <p><strong>How to use:</strong> Zoom in to see hotspots more precisely and zoom out to understand the overall distribution. Pan around to compare different districts and neighborhoods. Click <em>Default view</em> to return to the starting extent.</p>
+        <p><strong>Note:</strong> The heatmap is a smoothed visualization-individual tower locations may be spread visually depending on the heatmap radius and blur settings.</p>
+        <p><strong>Data & map:</strong> OpenStreetMap basemap and educational GeoJSON layers (districts + cell towers).</p>
+        <p>Riko Raheste, Tartu University, 2026</p>
+
+    </footer>
+
+    <!-- Load Leaflet FIRST -->
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+
+    <!-- Then load Leaflet Heat plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.heat@0.2.0/dist/leaflet-heat.min.js"></script>
+
+    <!-- Then your script -->
+    <script src="js/heatmap.js"></script>
+</body>
+</html>

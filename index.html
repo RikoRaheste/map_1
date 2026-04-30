@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Basic Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"/>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+
+</head>
+<body>
+    <div class="banner">
+        <img src="https://danielandbaker.co.uk/wp-content/uploads/2019/06/Commercial-Property-Law.jpg"
+             alt="Banner image">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">Basic Map</a>
+        <a href="choropleth.html">Choropleth Map</a>
+        <a href="heatmap.html">Heatmap</a>
+    </nav>
+
+
+    <div class="title">
+        <h1>Basic Leaflet Map</h1>
+    </div>
+    <button onclick="defaultMapSettings()">Default view</button>
+    <!-- 4. Container -->
+    <div class="container">
+
+        <!-- 5. Map -->
+        <div id="map"></div>
+    </div>
+
+    <footer class="page-footer">
+        <p><strong>About this map:</strong> This page shows Tartu districts and cell tower locations. Towers are grouped into clusters when zoomed out to keep the map readable.</p>
+        <p><strong>How to use:</strong> Zoom and pan to explore. Click a cluster to zoom in and reveal individual towers. Click <em>Default view</em> to return to the starting extent. Clicking on the district (outside of clusters) will reveal the name of the district.</p>
+        <p><strong>Data & map:</strong> OpenStreetMap basemap and educational GeoJSON layers (districts + cell towers).</p>
+        <p></p>Riko Raheste, Tartu University, 2026</p>
+    </footer>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+    <script src="js/javascript.js"></script>
+</body>
+</html>
